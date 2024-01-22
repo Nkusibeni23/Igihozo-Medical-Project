@@ -6,8 +6,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js",
-    "start-dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "start-dev": "node init && nodemon index.js"
   },
   "author": "Benny Chrispin",
   "license": "ISC",
